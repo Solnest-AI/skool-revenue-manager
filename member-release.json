@@ -1,0 +1,393 @@
+{
+ "repo": "Solnest-AI/skool-revenue-manager",
+ "slug": "revenue-manager",
+ "version": "5.2.0",
+ "files": [
+  {
+   "path": ".claude-plugin/marketplace.json",
+   "digest": "29e99efb2f2339446159c3b81b1e0e489a8b15f678737a1cb760506680746a69"
+  },
+  {
+   "path": ".env.example",
+   "digest": "57bff86f0d184f99a8d611eac5c1f3aac2027193eeaa0a6710e22a6064eba1ea"
+  },
+  {
+   "path": ".env.template",
+   "digest": "8eb276ab9ce785f02e5aa3dc55bb9187e2644ee47f73c83ff8a144f596aff703"
+  },
+  {
+   "path": ".gitattributes",
+   "digest": "d92e4e041e5d43cfbf2443ec2aa2b1ca1c59eb19cc60f1bb1c058ac05a20dad9"
+  },
+  {
+   "path": ".gitignore",
+   "digest": "835e800e16f06c563d8a901142ba7e483a94d767bbb89a11f28c0b15c0b89124"
+  },
+  {
+   "path": "CHANGELOG.md",
+   "digest": "f9c94eb6f81c8db6bc1fd50cc6a2d28e6747c4aea2b5faabe7ac0fdb602f1fd0"
+  },
+  {
+   "path": "CLAUDE.md",
+   "digest": "8111e85a51f7ecb2643f3ee6a9611dcdd4b561aaf7e2fa4843da3b2f20757e09"
+  },
+  {
+   "path": "LICENSE",
+   "digest": "eb53363404508d2d30e248d979cca07b9d9543943d3d6fcf625eba6ebd7dce75"
+  },
+  {
+   "path": "README.md",
+   "digest": "1b4ad1a79c328115573d7a3c2e7ec8807ad1af6563eda4b43ab954fb547e816c"
+  },
+  {
+   "path": "START HERE.md",
+   "digest": "de21dd726969e696def6db316881f14cee98014942d8ab28a1502cbb031fcd28"
+  },
+  {
+   "path": "UPDATE.md",
+   "digest": "bb36105cb7c5313c23efaf7900a7cf9a23f8159b76a65b6e296416c812fcb86f"
+  },
+  {
+   "path": "VERSION",
+   "digest": "e791457c25b99d69f3d5ca028f6a7f6d88f7e2d85af5162a92a8c5f3aecf59b0"
+  },
+  {
+   "path": "classroom.py",
+   "digest": "c244a3ec44c378b72a551cf5c3a22ce50b7052b1224e211a49d4d4831434e237"
+  },
+  {
+   "path": "practice.json",
+   "digest": "254a60e165274f951c9d598caf523f4b9a41d6d85bf430552ab156d32a9eca3f"
+  },
+  {
+   "path": "requirements.lock",
+   "digest": "182806e4f9520843aede58f81c424c0ccd61a9c505d28b2fd26fa6eee7c43c90"
+  },
+  {
+   "path": "requirements.txt",
+   "digest": "98a24ee50140b14103b49fdcf7b17e21b995b476040f29aa0fb7795f450b915b"
+  },
+  {
+   "path": "revenue-manager-plugin/.claude-plugin/plugin.json",
+   "digest": "da729d26d957112a86d3fee1f9dee83e74d2bc11262b4dd1022cf02d0512d591"
+  },
+  {
+   "path": "revenue-manager-plugin/migrations/001_revenue_tables.sql",
+   "digest": "e92b4e58487faeda227af48a912cc6a28c162d800e23eafb3adc9db43fb588c1"
+  },
+  {
+   "path": "revenue-manager-plugin/migrations/002_outcome_columns.sql",
+   "digest": "6b038623d3379a2c16682e2ee23fea7263c2f7656eb373de0eb026d8c498f74a"
+  },
+  {
+   "path": "revenue-manager-plugin/migrations/003_service_role_policies.sql",
+   "digest": "a7024384f6d99ad0aa95fc42476577c185ed34c70202f27c119202f941f7d421"
+  },
+  {
+   "path": "revenue-manager-plugin/migrations/004_pricelabs_recommendations.sql",
+   "digest": "33efd58f62d7eef745103a2436fe57901862c3d40dc3378406ac8423ba28f3a9"
+  },
+  {
+   "path": "revenue-manager-plugin/references/audit.md",
+   "digest": "ac2733b308feceec5d5b3f7074597480b896feaf29ea9c525ebfec5441a68541"
+  },
+  {
+   "path": "revenue-manager-plugin/references/beyond.md",
+   "digest": "180550365aba7a078e304f92e12c0525fae00818ac9c3aeeaa8045c86c35e457"
+  },
+  {
+   "path": "revenue-manager-plugin/references/framework.md",
+   "digest": "fa50280f3dd1c7fc4b288abdea987095dff65dc6da131a8439fa387cf189c8cd"
+  },
+  {
+   "path": "revenue-manager-plugin/references/guesty.md",
+   "digest": "ca35a13d74063115f258ec592f3ee07ef69aa41f867cf8a4fe4004bb591dfed0"
+  },
+  {
+   "path": "revenue-manager-plugin/references/hospitable.md",
+   "digest": "01cc92cda347a7d8d761d0b6bc4764e8e029361b8bdf09b1b75e1d1a55721715"
+  },
+  {
+   "path": "revenue-manager-plugin/references/hostaway.md",
+   "digest": "51b1b3982d4e65f73ead6efb573e6f81696b30824835d5a3784a0ada904b7417"
+  },
+  {
+   "path": "revenue-manager-plugin/references/hostfully.md",
+   "digest": "c00ed0ded7a253cdaf6320b25815295d005fdeed16568b9dcceed22de8a79e3f"
+  },
+  {
+   "path": "revenue-manager-plugin/references/intellihost.md",
+   "digest": "27c79ddafef9e9ea00474ea6b734d8abd46ede10f71b8e170345083af66b5ca1"
+  },
+  {
+   "path": "revenue-manager-plugin/references/lodgify.md",
+   "digest": "aff92aea8d23eb79424530728c61f0e7d203e6aca765f2798eaeb80f90dac0c3"
+  },
+  {
+   "path": "revenue-manager-plugin/references/ownerrez.md",
+   "digest": "3ac3edc0104ef4a37170aaae5c17330ad576b9f9df5edba13a3d7c305bb843e0"
+  },
+  {
+   "path": "revenue-manager-plugin/references/pms-and-tools.md",
+   "digest": "3be60eb470cba81da1fed19f4a0f49ecd846f1cb4551306cbecb54eb40c475f9"
+  },
+  {
+   "path": "revenue-manager-plugin/references/pricelabs.md",
+   "digest": "6e27d675b0d68c06b58df7e75f7a0930a7e0bcd591f6a6ee1d1e8ccf2cdf62ee"
+  },
+  {
+   "path": "revenue-manager-plugin/references/ranking-rankbreeze-vs-intellihost.md",
+   "digest": "1a4630908f92cb1ac7c6e66ea6e2916cf920ebcacb08ef60f8a28fb99873e58b"
+  },
+  {
+   "path": "revenue-manager-plugin/references/smoobu.md",
+   "digest": "787f8607648bde426eb5358907d1d4fda9eba5e9449dec7a4f0300d1cb7442ed"
+  },
+  {
+   "path": "revenue-manager-plugin/references/uplisting.md",
+   "digest": "478912aff6ac5ee6595d2158c6a1599f7ed8f9b57f4d31cff0562de9591176c3"
+  },
+  {
+   "path": "revenue-manager-plugin/references/workbook.md",
+   "digest": "bfb97ffa67842e62e05959da93e8b867bd3b328543ec1fdee31f1f2a8e6aa94b"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/SKILL.md",
+   "digest": "349ba3a21e1f9c7e4f264a62b88fd73deca087eea75ce48a6e9785338162aa97"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/.gitignore",
+   "digest": "e4eff282bc7b2c708318b6ea80b2b94798b38e59fc9f237e020ccaf867eac412"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_beyond.py",
+   "digest": "3f07112534025fc035b1d285a25357f6d351dcb72bfc9aeffa3349bac67a0243"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_beyond_runner.py",
+   "digest": "2992b1ca297fbeb9c72a396bca34e53aeada744abcdb9ed7bb20394230e8f589"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_beyond_write.py",
+   "digest": "9c33c92ecc673b12c029ac94d07b427abf866d8c53cec8e3d0d1a8acc5f53d3f"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_cache.py",
+   "digest": "e4e0be6e57bd9276fdcba9bd9879fdcbd5933fa9b1ddaa7bfb14be1e2baeeab8"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_calendar.py",
+   "digest": "e884949d26ee48826a3337a7dfc6fe12ce72ca2dc5fa773e95015d4131ba32b8"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_calendar_write.py",
+   "digest": "233acba7be9ebdaa411aa9660c07d04bacabed1a99d84e0a6e8a0e467c6f9cb3"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_match.py",
+   "digest": "7f68007e020b5c69dfa9a62970599be8f5d4b82b17f1dd9b69c555f22177815c"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_mcp_rpc.py",
+   "digest": "4de39ccdb0979ac866de220626804c3f727675bf45f90290ac88ac7403eac100"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_money.py",
+   "digest": "40f45e255cc3fca71ac07ccd56d24f359125d4b79f45e2ce5ce56931d80b4459"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_mvp_analysis.py",
+   "digest": "a69d59daabc2d06e8c071aafbdd1e254e33c7e755f51065c2da1ac36914c0c67"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_mvp_comps.py",
+   "digest": "367ef2a0dd552494faf8b2bc09cb5804b262d452521ca9e538101bb6f6740f99"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_mvp_config.py",
+   "digest": "dc0f33388dcb8b9d994f1f8902e8fa5829ce371c681a936bf005a30cf0072346"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_mvp_pms.py",
+   "digest": "53fda377d3e9e62230f02df6dd8af705f29224c6888cc662612512dbc668bf2a"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_mvp_rankbreeze.py",
+   "digest": "8c21d52eab48d96eba4c3d5c17307d28a6ab63d29219d0b737151e1a403525df"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_mvp_recommendations.py",
+   "digest": "7efa92c57b2fda0e3f2ec7a608319e19cc39185198888e843707188ac42280ae"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_mvp_sources.py",
+   "digest": "6afb313c479a3fb4717d3d6e6f30f69ed9f0f04314c64be668e70e93c9b73bf1"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_mvp_store.py",
+   "digest": "75acf7433b8726657f4abb37529bee0f1840894d7880d11f8a8b05290b29849d"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_mvp_write.py",
+   "digest": "1ef90c3ec13b96542fb10126cf5c5e91cfedc001f95f9b44710cd070b6cf9f4e"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_pms_guesty.py",
+   "digest": "c626f9c6176171d3b908b9f12dcca9f5fdef86648033a4fc295177dd3c90e90a"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_pms_hospitable.py",
+   "digest": "225f9fcee894b3e2f511362acf5c9e51cc73e0cb070decbf1cfcb1441eaf91f0"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_pms_hostaway.py",
+   "digest": "fbb79ec2f5ef1e27a31822f935cfb919bc5f5672871eb8252069fb07833c15db"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_pms_hostfully.py",
+   "digest": "96c86db947a4e84c2b65c4a1985664198ce5a6167ee48271b9d64eddee1ab805"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_pms_lodgify.py",
+   "digest": "817415121568943f89a12ef353a5b99f03d08199bda03c4a80e7b7a1e86ae3fb"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_pms_ownerrez.py",
+   "digest": "d9a5049dd6e2441f4fd831c4a521a4c512acbbc9c4e70ebee248b898c9d1d7e0"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_pms_registry.py",
+   "digest": "2cf0e92dca8f6b31b3fc84cd5c923e4fdeb4e6010d96a8dc172a5f93bf17e77d"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_pms_smoobu.py",
+   "digest": "c19fb8a976b6228e8556c74c4f262703dfb71af5c7295186fb4df21078736007"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_pms_target_kit.py",
+   "digest": "7ac85a98414d24c5460b0eeca0b7e0b707fe938a6dcbe83b81268f47d2fc2ed7"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_pms_uplisting.py",
+   "digest": "e6a16bbb67f11341b45fff013306a6a07f74c815cdac123fa08f7bd5c1a4efc3"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_pms_write_http.py",
+   "digest": "77b56c719831ec52e23b563b582d2d5003f609e31e5e323d8c5e8b6ddde7f716"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_rank_intellihost.py",
+   "digest": "2791daee63b906f8186f5111cac8f082dadede110ec3e12d7c9baa6e530b2460"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_seasons.py",
+   "digest": "d1737db13167c08e601b727f814a3ea479d7a7bc0c40929c11147db202868d3e"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_tz.py",
+   "digest": "33d00b35aab38dc863dc63aabeec4390c992b681f221205db627e0e8cc5c9c36"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/analyze90.py",
+   "digest": "3848e10bfeb0e2502ab0c211d7c42526eb1cc0810e2206679020343c267bc503"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/apply_change.py",
+   "digest": "c79dab2d3246907b8dfbf643751e629dfb18fe0b8144b681871daf5b92b20f95"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/attribution.py",
+   "digest": "4c76e686736dd8cb9f74444347755e70f8b80e948b7faa6ca4e12bde9e8bc352"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/customization_write.py",
+   "digest": "eddac3557cfed8d2e3defe52f715f204243845a0238697c05641fb0125a5ec59"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/factcheck.py",
+   "digest": "cdb4b7893aede37be86d9d374709af21c04c3f56344209f8f005b84d95df8a8f"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/flywheel.py",
+   "digest": "e686350dd5e403cfa64767b7c433eded6896b2819067f029f145dbd1556edaf7"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/flywheel_brief.py",
+   "digest": "f7ce9c43c643b4df6bc7847e511e04ab2f5a39023c537fbadbce8b16dd28e606"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/reconcile_pms.py",
+   "digest": "0c324fb60b8b76f69b8ec36790342eae147345bc67775d800447caa683271806"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/reduce_comps.py",
+   "digest": "e613ffede6d95ed225817a0bee319b3ac2c625529f9997574c1acefb24d37161"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/reduce_customizations.py",
+   "digest": "c2022e387937d5459d8d97e3ce9a1d14f7f94fa77edd5017431cc137a10f2419"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/reduce_neighborhood.py",
+   "digest": "4c64b83ea87767147411ee6a059745631e12e72dacdf237fd04e227656530c29"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/reduce_overrides.py",
+   "digest": "92173fbf2c2d51895d3dd8d77958639340724429fcc0ab61cf0d1fe581201f62"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/reduce_prices.py",
+   "digest": "ad511a6f7606f68112dde68e728cc8ee0b9f83a883e13059f11f6f68199f55df"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/reduce_reservations.py",
+   "digest": "7345726f7390fdcea5bb2408f7dcefc124bc6eb730d7fea61c293b2a7ca6881f"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/rules_first.py",
+   "digest": "34f7bc823b70a774365702e48f3ce6ef29abad78bf2a750edd708b935545b783"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/setup_properties.py",
+   "digest": "e95ad754567a289835f90d6a14d2b3038754acfa4179d80d0466b0846ccabb27"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/report/build_workbook.py",
+   "digest": "9307886157812d5351577a1c8436faee22ea8d38210163e37ff542e5a24dc7d3"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/report/sample_data.json",
+   "digest": "53aef08b2287a7d487da3a76e6c319e8fbcfec774add46d24a3711fd53fb84f6"
+  },
+  {
+   "path": "scripts/solnest_autoupdate.py",
+   "digest": "687ad3374e4c6c78915cd3d7ea6d2f11434bb36f6b1bb63a61bd4e4293dbdec7"
+  },
+  {
+   "path": "setup_member.py",
+   "digest": "131049890748caf843bffe39998587acb089837b315982d25fd52f298b1e48eb"
+  }
+ ],
+ "backupFiles": [
+  {
+   "path": ".gitignore",
+   "digest": "185aac17adaf6033b11cee4e2ee32f110a9f2bc01d209a6361908ff4d1d6c51d"
+  },
+  {
+   "path": "CLAUDE.md",
+   "digest": "4066c87ff4cf835662aa529a52bfba6904c5b87299638f690aab0554e196ea99"
+  },
+  {
+   "path": "START HERE.md",
+   "digest": "eaf2a3460cb4e8579179bc6526edae6d1c18f918b7f91094f135a14505e3b7bf"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/SKILL.md",
+   "digest": "a7e041431754c8a82c815e5f55f2e43a64b38446d08e309403ebb099c31b5fb8"
+  },
+  {
+   "path": "revenue-manager-plugin/skills/revenue-manager/fetch/_pms_guesty.py",
+   "digest": "6d56b5e300373bba7265d639326c234001af38fe551e3db83a0589f1933db7ec"
+  }
+ ]
+}

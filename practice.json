@@ -1,0 +1,2726 @@
+{
+ "start": "2031-06-10",
+ "as_of": "2031-06-10T12:00:00+00:00",
+ "days": 90,
+ "inputs": {
+  "property": {
+   "id": "fixture-property",
+   "name": "Synthetic Suite",
+   "currency": "CAD",
+   "timezone": "UTC",
+   "capacity": {
+    "max": 2,
+    "bedrooms": 1
+   }
+  },
+  "calendar": [
+   {
+    "date": "2031-06-10",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": false,
+    "status_reason": "RESERVED",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-06-11",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": false,
+    "status_reason": "RESERVED",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-06-12",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": false,
+    "status_reason": "RESERVED",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-06-13",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": false,
+    "status_reason": "RESERVED",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-06-14",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": false,
+    "status_reason": "RESERVED",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-06-15",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": false,
+    "status_reason": "BLOCKED",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-06-16",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-06-17",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-06-18",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-06-19",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-06-20",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-06-21",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-06-22",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-06-23",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-06-24",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-06-25",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-06-26",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-06-27",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-06-28",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-06-29",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-06-30",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-01",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-02",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-03",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-04",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-05",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-06",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-07",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-08",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-09",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-10",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-11",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-12",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-13",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-14",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-15",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-16",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-17",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-18",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-19",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-20",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-21",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-22",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-23",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-24",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-25",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-26",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-27",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-28",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-29",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-30",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-07-31",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-01",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-02",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-03",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-04",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-05",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-06",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-07",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-08",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-09",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-10",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-11",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-12",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-13",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-14",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-15",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-16",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-17",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-18",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-19",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-20",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-21",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-22",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-23",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-24",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-25",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-26",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-27",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-28",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-29",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-30",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-08-31",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-09-01",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-09-02",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-09-03",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-09-04",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-09-05",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-09-06",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   },
+   {
+    "date": "2031-09-07",
+    "price_cents": 12000,
+    "currency": "CAD",
+    "min_stay": 1,
+    "available": true,
+    "status_reason": "AVAILABLE",
+    "closed_for_checkin": false,
+    "closed_for_checkout": false
+   }
+  ],
+  "reservations": {
+   "data": [
+    {
+     "id": "fixture-booked",
+     "platform": "airbnb",
+     "status": "accepted",
+     "property_ids": [
+      "fixture-property"
+     ],
+     "booking_date": "2031-06-08T12:00:00+00:00",
+     "check_in": "2031-06-10T16:00:00+00:00",
+     "check_out": "2031-06-12T10:00:00+00:00",
+     "nights": 2,
+     "reservation_status": {
+      "current": {
+       "category": "accepted"
+      },
+      "history": [
+       {
+        "category": "accepted",
+        "changed_at": "2031-06-08T12:00:00+00:00"
+       }
+      ]
+     },
+     "financials": {
+      "currency": "CAD",
+      "host_accommodation_cents": 24000,
+      "host_discounts": [],
+      "host_accommodation_breakdown": []
+     }
+    },
+    {
+     "id": "fixture-held",
+     "platform": "airbnb",
+     "status": "request",
+     "property_ids": [
+      "fixture-property"
+     ],
+     "booking_date": "2031-06-08T12:00:00+00:00",
+     "check_in": "2031-06-12T16:00:00+00:00",
+     "check_out": "2031-06-14T10:00:00+00:00",
+     "nights": 2,
+     "reservation_status": {
+      "current": {
+       "category": "request"
+      },
+      "history": [
+       {
+        "category": "request",
+        "changed_at": "2031-06-08T12:00:00+00:00"
+       }
+      ]
+     },
+     "financials": {
+      "currency": "CAD",
+      "host_accommodation_cents": 24000,
+      "host_discounts": [],
+      "host_accommodation_breakdown": []
+     }
+    },
+    {
+     "id": "fixture-zero",
+     "platform": "airbnb",
+     "status": "accepted",
+     "property_ids": [
+      "fixture-property"
+     ],
+     "booking_date": "2031-06-08T12:00:00+00:00",
+     "check_in": "2031-06-14T16:00:00+00:00",
+     "check_out": "2031-06-15T10:00:00+00:00",
+     "nights": 1,
+     "reservation_status": {
+      "current": {
+       "category": "accepted"
+      },
+      "history": [
+       {
+        "category": "accepted",
+        "changed_at": "2031-06-08T12:00:00+00:00"
+       }
+      ]
+     },
+     "financials": {
+      "currency": "CAD",
+      "host_accommodation_cents": 0,
+      "host_discounts": [],
+      "host_accommodation_breakdown": []
+     }
+    }
+   ],
+   "total": 3,
+   "complete": true
+  },
+  "reviews": {
+   "data": [
+    {
+     "id": "fixture-review",
+     "platform": "airbnb",
+     "rating": 4.9,
+     "reviewed_at": "2031-06-08T12:00:00+00:00"
+    }
+   ],
+   "total": 1,
+   "complete": true
+  },
+  "context": {
+   "settings": {
+    "channel_markup_pct": {
+     "airbnb": 20
+    },
+    "max_delta_pct": 0.15,
+    "channel_markup_source": {
+     "source_type": "operator_confirmed",
+     "confirmed_at": "2031-06-09T12:00:00+00:00"
+    }
+   }
+  },
+  "listing": {
+   "currency": "CAD",
+   "min": 80,
+   "base": 120,
+   "max": 200
+  },
+  "prices": {
+   "data": [
+    {
+     "date": "2031-06-10",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "Booked",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-06-11",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "Booked",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-06-12",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-06-13",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-06-14",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "Booked",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-06-15",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "Blocked",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-06-16",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-06-17",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-06-18",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-06-19",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-06-20",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-06-21",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-06-22",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-06-23",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-06-24",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-06-25",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-06-26",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-06-27",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-06-28",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-06-29",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-06-30",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-01",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-02",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-03",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-04",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-05",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-06",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-07",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-08",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-09",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-10",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-11",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-12",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-13",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-14",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-15",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-16",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-17",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-18",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-19",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-20",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-21",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-22",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-23",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-24",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-25",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-26",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-27",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-28",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-29",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-30",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-07-31",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-01",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-02",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-03",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-04",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-05",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-06",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-07",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-08",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-09",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-10",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-11",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-12",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-13",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-14",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-15",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-16",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-17",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-18",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-19",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-20",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-21",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-22",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-23",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-24",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-25",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-26",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-27",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-28",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-29",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-30",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-08-31",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-09-01",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-09-02",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-09-03",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-09-04",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-09-05",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-09-06",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    },
+    {
+     "date": "2031-09-07",
+     "price": 120,
+     "user_price": 999,
+     "uncustomized_price": 110,
+     "min_stay": 1,
+     "booking_status": "",
+     "unbookable": 0
+    }
+   ],
+   "last_refreshed_at": "2031-06-10T11:00:00+00:00"
+  },
+  "market": {
+   "data": [
+    {
+     "date": "2031-06-10",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-06-11",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-06-12",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-06-13",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-06-14",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-06-15",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-06-16",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-06-17",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-06-18",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-06-19",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-06-20",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-06-21",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-06-22",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-06-23",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-06-24",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-06-25",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-06-26",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-06-27",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-06-28",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-06-29",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-06-30",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-01",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-02",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-03",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-04",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-05",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-06",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-07",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-08",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-09",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-10",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-11",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-12",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-13",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-14",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-15",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-16",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-17",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-18",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-19",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-20",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-21",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-22",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-23",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-24",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-25",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-26",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-27",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-28",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-29",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-30",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-07-31",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-01",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-02",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-03",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-04",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-05",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-06",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-07",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-08",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-09",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-10",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-11",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-12",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-13",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-14",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-15",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-16",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-17",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-18",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-19",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-20",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-21",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-22",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-23",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-24",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-25",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-26",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-27",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-28",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-29",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-30",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-08-31",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-09-01",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-09-02",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-09-03",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-09-04",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-09-05",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-09-06",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    },
+    {
+     "date": "2031-09-07",
+     "p25": 75,
+     "p50": 85,
+     "p75": 95,
+     "p90": 110,
+     "occ": 50,
+     "occ_stly": 45
+    }
+   ],
+   "listings_used": 24,
+   "base_percentiles": {
+    "p50": 85,
+    "p75": 95,
+    "p90": 110
+   }
+  },
+  "overrides": [],
+  "rules": {
+   "raw": {},
+   "summary": {}
+  },
+  "funnel": {
+   "status": "ok",
+   "current_month": "2031-06",
+   "last_sync_date": "2031-06-10",
+   "age_days": 0,
+   "visibility_row": {
+    "integration_status": "active",
+    "date": "2031-06-10",
+    "period": "2031-06",
+    "similar_listings_comparison": {
+     "first_page_impressions": {
+      "listing": 1000,
+      "similar_listings": 900
+     },
+     "click_through_rate": {
+      "listing": 15,
+      "similar_listings": 14
+     },
+     "view": {
+      "listing": 150,
+      "similar_listings": 130
+     },
+     "wishlist": {
+      "listing": 4,
+      "similar_listings": 3
+     },
+     "booking_rate": {
+      "listing": 8,
+      "similar_listings": 8
+     },
+     "conversion_rate": {
+      "listing": 1.2,
+      "similar_listings": 1.1
+     }
+    }
+   }
+  },
+  "rankings": [
+   {
+    "date": "2031-06-10",
+    "position": 8,
+    "page": 1
+   }
+  ]
+ }
+}
